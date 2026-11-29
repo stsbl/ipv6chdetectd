@@ -13,7 +13,7 @@ Depends: iserv-update,
          ${misc:Depends},
          ${perl:Depends}
 Breaks: stsbl-iserv-dns-over-tls-tunnel (<< 26.10.28.1),
-        stsbl-iserv-config-ipv6 (<< 26.10.28.1),
+        stsbl-iserv-config-ipv6 (<< 26.11.29.2),
         stsbl-iserv-ipv6-support (<< 26.10.28.1),
         stsbl-iserv-dns-ula (<< 26.10.28.1),
         stsbl-iserv-server-radvd (<< 26.10.28.1),
